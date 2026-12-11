@@ -126,7 +126,7 @@
     <xacro:property name="contact_com_z" value="0.0011936"/>
     <xacro:property name="contact_ixx" value="1e-12"/>
     <xacro:property name="contact_ixy" value="0.0"/>
-    <xacro:property name="contact_ixz" value="0.000004"/>
+    <xacro:property name="contact_ixz" value="0"/>
     <xacro:property name="contact_iyy" value="1e-12"/>
     <xacro:property name="contact_iyz" value="0.0"/>
     <xacro:property name="contact_izz" value="1e-12"/>
