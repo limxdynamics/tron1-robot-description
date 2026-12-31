@@ -60,7 +60,7 @@
                     <geom name="hip_L_collision" type="cylinder" pos="-0.1 -0.02 -0.14" euler="0 0.53 0" size="0.035 0.09" rgba="0 0 1 0" />
 
                     <body name="knee_L_Link" pos="-0.15 -0.0205 -0.25981">
-                        <inertial pos="0.05168 0.00152 -0.08148" quat="0.668191 -0.202995 -0.19946 0.687408" mass="0.55" diaginertia="0.00419956 0.00414131 0.000138393" />
+                        <inertial pos="0.0756053073 0.00114273824 -0.124051461" quat="0.666349254 -0.19355578 -0.182960189 0.69644842" mass="0.730001" diaginertia="0.00961893081 0.00954758278 0.000224052533" />
                         <joint name="knee_L_Joint" pos="0 0 0" axis="0 -1 0" limited="true" range="-0.872665 1.36136" />
                         <geom class="visual" rgba="0.79216 0.81961 0.93333 1" mesh="knee_L_Link" />
                         <geom name="knee_L_collision" type="cylinder" pos="0.078 0 -0.12" euler="0 -0.55 0" size="0.015 0.13" rgba ="0 0 1 0"/>
@@ -84,7 +84,7 @@
                     <geom name="hip_R_collision" type="cylinder" pos="-0.10 0.025 -0.14" euler="0 0.53 0" size="0.035 0.09" rgba="0 0 1 0" />
 
                     <body name="knee_R_Link" pos="-0.15 0.0205 -0.25981">
-                        <inertial pos="0.05168 -0.00152 -0.08148" quat="0.687408 -0.19946 -0.202995 0.668191" mass="0.55" diaginertia="0.00419956 0.00414131 0.000138393" />
+                        <inertial pos="0.0756053073 -0.00114273809 -0.124051461" quat="0.696448431 -0.182960185 -0.193555783 0.666349242" mass="0.730001" diaginertia="0.00961893081 0.00954758278 0.000224052533" />
                         <joint name="knee_R_Joint" pos="0 0 0" axis="0 1 0" limited="true" range="-1.36136 0.872665" />
                         <geom class="visual" rgba="0.79216 0.81961 0.93333 1" mesh="knee_R_Link" />
                         <geom name="knee_R_collision" type="cylinder" pos="0.078 0 -0.12" euler="0 -0.55 0" size="0.015 0.13" rgba ="0 0 1 0"/>
